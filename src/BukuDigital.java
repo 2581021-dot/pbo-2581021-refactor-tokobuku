@@ -1,10 +1,10 @@
-public class BukuDigital extends Buku {
+public class BukuDigital extends Buku implements DapatDiunduh {
     private static final int DISKON_PERSEN = 20;
 
     private final double ukuranMB;
 
     public BukuDigital(String judul, String penulis, int harga, double ukuranMB) {
-        super("DIGITAL", judul, penulis, harga);
+        super(judul, penulis, harga);
         this.ukuranMB = ukuranMB;
     }
 

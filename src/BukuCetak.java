@@ -1,10 +1,10 @@
-public class BukuCetak extends Buku {
+public class BukuCetak extends Buku implements DapatDikirim {
     private static final int ONGKIR_PER_500_GRAM = 5000;
 
     private final int beratGram;
 
     public BukuCetak(String judul, String penulis, int harga, int beratGram) {
-        super("CETAK", judul, penulis, harga);
+        super(judul, penulis, harga);
         this.beratGram = beratGram;
     }
 
