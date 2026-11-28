@@ -1,5 +1,6 @@
-public class TokoBukuKotor {
+public class TokoBukuSolid {
     public static void main(String[] args) {
+        // Composition root: satu-satunya tempat object disusun.
         StrukPrinter printer = new StrukPrinter();
         PenyimpanRiwayat riwayat = new FileRiwayat();
         PengirimNotifikasi notifikasi = new EmailSender();
