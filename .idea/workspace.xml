@@ -5,20 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="89e4fcaf-9ea5-491f-bfce-c2d0607ba00a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/DapatDikirim.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DapatDiunduh.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/EWallet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/MetodeBayar.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Transfer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Tunai.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Buku.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Buku.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/BukuCetak.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/BukuCetak.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/KalkulatorBayar.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/KalkulatorHarga.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Keranjang.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Keranjang.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Produk.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Produk.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StrukPrinter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrukPrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PengirimNontifikasi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PenyimpananRiwayat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/EmailSender.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/EmailSender.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FileRiwayat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/FileRiwayat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Kasir.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Kasir.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/TokoBukuKotor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/TokoBukuKotor.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
