@@ -17,10 +17,18 @@ public class Keranjang {
         return isi.size();
     }
 
+    public int totalBelanja() {
+        int total = 0;
+        for (Buku b : isi) {
+            total += b.getHargaAkhir();
+        }
+        return total;
+    }
+
     public int totalBeratGram() {
         int total = 0;
         for (Buku b : isi) {
-            if (b.jenis.equals("CETAK")) {
+            if (b.getJenis().equals("CETAK")) {
                 total += b.getBeratGram();
             }
         }

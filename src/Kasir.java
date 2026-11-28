@@ -1,16 +1,11 @@
 public class Kasir {
-    private final KalkulatorHarga harga = new KalkulatorHarga();
-    private final KalkulatorBayar pembayaran = new KalkulatorBayar();
-    private final StrukPrinter printer = new StrukPrinter(harga, pembayaran);
+    private final StrukPrinter printer = new StrukPrinter();
     private final FileRiwayat riwayat = new FileRiwayat();
     private final EmailSender email = new EmailSender();
 
-    public void checkout(Keranjang keranjang, String pelanggan, String alamatEmail, String metode) {
-        int total = 0;
-        for (Buku b : keranjang.getIsi()) {
-            total += harga.hargaAkhir(b);
-        }
-        int bayar = pembayaran.totalBayar(metode, total);
+    public void checkout(Keranjang keranjang, String pelanggan, String alamatEmail, MetodeBayar metode) {
+        int total = keranjang.totalBelanja();
+        int bayar = metode.hitungTotalBayar(total);
 
         printer.cetak(pelanggan, keranjang, metode, total, bayar);
 
